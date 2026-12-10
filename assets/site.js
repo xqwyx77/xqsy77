@@ -35,11 +35,9 @@
         { src: 'assets/img/luna-n5.webp', alt: '粉发恶魔少女持法杖立于锻造台旁，白胖宠物与绿芽精随行，标题图纸打造·宠物相伴', cap: '图纸打造 · 宠物相伴' }
       ],
       promos: ['公测定档 · 12 月 10 日', '预约开启 · 享多重福利', '冒险家启程 · 登录领好礼'],
-      dlStatus: 'PC 客户端 · 直达',
-      downloads: [
-        { platform: 'PC 客户端', label: '下载 PC 端安装包（约 82.5 MB）', url: 'https://sdkn-ldy.zhangyu39.com/index/downGamePc?app=44818', primary: true }
-      ],
-      dlNote: '链接为 PC 客户端安装包，Windows 系统下载后按提示安装；安卓与 iOS 入口开放后本站会在此补齐。'
+      dlStatus: '官网预约 · 待开放',
+      downloads: [],
+      dlNote: '下载链接稍后补充，开服活动与版本动态以小七直播间公告为准。'
     },
     {
       id: 'elf',
@@ -224,7 +222,6 @@
     if (p.indexOf('App Store') >= 0) return 'iOS 商店';
     if (p.indexOf('渠道') >= 0) return '渠道下载页';
     if (p.indexOf('APK') >= 0 || p.indexOf('安卓') >= 0) return '安卓直装';
-    if (p.indexOf('PC') >= 0) return 'PC 客户端';
     return '下载入口';
   }
   function heroMainLabel(d) {
@@ -232,7 +229,6 @@
     if (k === 'iOS 商店') return '下载 iOS 版';
     if (k === '渠道下载页') return '前往下载页';
     if (k === '安卓直装') return '下载安卓版';
-    if (k === 'PC 客户端') return '下载 PC 版';
     return '立即下载';
   }
   /* iOS 设备优先打开 App Store；其余设备沿用 primary 首选；档案下载面板始终列出全部渠道 */
@@ -255,7 +251,6 @@
     if (k === 'iOS 商店') return 'iOS';
     if (k === '安卓直装') return '安卓';
     if (k === '渠道下载页') return '渠道页';
-    if (k === 'PC 客户端') return 'PC';
     return '下载';
   }
   function cardPlatforms(g) {
