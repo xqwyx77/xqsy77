@@ -7,8 +7,49 @@
 
   var GAMES = [
     {
-      id: 'luna',
+      id: 'quanli',
       index: '01',
+      name: '权力之望',
+      short: '权力之望',
+      latin: 'LORDNINE',
+      accent: '#C8A24B',
+      genre: '无固定职业 · 魔幻 MMO',
+      tags: ['无固定职业', '九武器切换', '魔幻大世界', '预约中'],
+      hook: '九种武器自由切换，54 种能力自由搭配，第十位领主等你来。',
+      cardHook: '无固定职业成长，九武器随心切换，中世纪奇幻大世界预约开启。',
+      hero: { src: 'assets/img/quanli-hero.webp', alt: '《权力之望》主视觉：黑旗龙骑士与晨曦城堡大军列阵，权力之望 LORDNINE，无固定职业魔幻 MMO 预约开启' },
+      card: { src: 'assets/img/quanli-card.webp', alt: '《权力之望》三主角海报：剑士、弓手与女法师立于雪山城堡前，九种武器自由切换、54 种能力自由搭配、60+ 战斗流派' },
+      icon: 'assets/img/quanli-icon.webp',
+      desc: '无固定职业的魔幻大世界：九种武器随心切换，54 种能力自由搭配，60+ 战斗流派任你组合。城堡、山脉与巨龙的中世纪奇幻版图上，剑士、弓手、法师只是起点，第十位领主的位置留给你。目前预约开启，开服时间与下载入口以客服通知为准。',
+      feats: [
+        ['无固定职业', '九种武器随心切换，能力流派自由组合，不用被一个职业绑死，想怎么玩就怎么玩。'],
+        ['60+ 战斗流派', '54 种能力自由搭配，近战、远程、法术各有打法，一套技能玩出多种节奏。'],
+        ['魔幻大世界', '城堡、山脉、巨龙与军团，中世纪奇幻版图逐步展开，世界首领与领地争斗等你加入。'],
+        ['预约福利', '史诗坐骑、传说装备、限时福利与专属称号待领，预约成功后开服第一时间通知。']
+      ],
+      gallery: [
+        { src: 'assets/img/quanli-g1.webp', alt: '《权力之望》夕阳河谷城堡海报：四名角色沿石阶望向城堡与河谷，九武器自由切换 · 60+ 战斗流派 · 第十位领主等你来', cap: '领主集结 · 河谷城堡' },
+        { src: 'assets/img/quanli-g2.webp', alt: '《权力之望》双剑徽章方形海报：黑金盾徽与交叉利剑，预约开启 · 福利待领', cap: '预约开启 · 福利待领' },
+        { src: 'assets/img/quanli-g3.webp', alt: '《权力之望》竖版海报：紫披风女剑士持剑立于月下城堡前，无固定职业成长 · 九种武器随心切换 · 中世纪奇幻大世界', cap: '月下女剑士 · 竖版海报' },
+        { src: 'assets/img/quanli-g4.webp', alt: '《权力之望》方形标题海报：蓝甲与红袍两名角色，LN 權力之望标识', cap: 'LN · 权力之望' }
+      ],
+      video: {
+        segments: [
+          { label: '预告片一 · 军团列阵', poster: 'assets/img/quanli-v1.webp', src: 'assets/video/quanli-demo-1.mp4' },
+          { label: '预告片二 · 女法师登场', poster: 'assets/img/quanli-v2.webp', src: 'assets/video/quanli-demo-2.mp4' }
+        ],
+        len: '两段预告 · 约 1 分 49 秒',
+        note: '《权力之望》预约宣传片两段，已压缩为 720p，取自官方宣传素材。'
+      },
+      reserve: true,
+      reserveQr: 'assets/img/quanli-qr.webp',
+      dlStatus: '预约中 · 待上线',
+      downloads: [],
+      dlNote: '游戏尚未上线，暂不提供下载；点击「立即预约」扫码添加客服，登记预约并接收开服通知。'
+    },
+    {
+      id: 'luna',
+      index: '02',
       name: '露娜2：拾光之约',
       short: '露娜2',
       latin: 'LUNA 2',
@@ -43,7 +84,7 @@
     },
     {
       id: 'elf',
-      index: '02',
+      index: '03',
       name: '精灵永恒',
       short: '精灵永恒',
       latin: 'JINGLING YONGHENG',
@@ -73,7 +114,7 @@
     },
     {
       id: 'ice',
-      index: '03',
+      index: '04',
       name: '小小屠龙 · 冰雪传奇',
       short: '小小屠龙',
       latin: 'BINGXUE CHUANQI',
@@ -105,7 +146,7 @@
     },
     {
       id: 'lian',
-      index: '04',
+      index: '05',
       name: '英雄连城',
       short: '英雄连城',
       latin: 'YINGXIONG LIANCHENG',
@@ -140,7 +181,7 @@
     },
     {
       id: 'taoyuan',
-      index: '05',
+      index: '06',
       name: '桃园将帅录',
       short: '桃园将帅录',
       latin: 'TAOYUAN JIANGSHUALU',
@@ -175,7 +216,7 @@
     },
     {
       id: 'cq',
-      index: '06',
+      index: '07',
       name: '3D传奇点卡版',
       short: '3D传奇',
       latin: '3D LEGEND',
@@ -337,9 +378,11 @@
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>' +
       '<div class="card-actions">' +
         '<button type="button" class="card-act" data-card-act="video" data-i="' + i + '">实机演示</button>' +
-        (g.maintenance
-          ? '<button type="button" class="card-act alt disabled" disabled>暂未开放</button>'
-          : '<button type="button" class="card-act alt" data-card-act="download" data-i="' + i + '">直接下载</button>') +
+        (g.reserve
+          ? '<button type="button" class="card-act alt" data-card-act="reserve" data-i="' + i + '">立即预约</button>'
+          : g.maintenance
+            ? '<button type="button" class="card-act alt disabled" disabled>暂未开放</button>'
+            : '<button type="button" class="card-act alt" data-card-act="download" data-i="' + i + '">直接下载</button>') +
       '</div>' +
       '</div></article>';
   }).join('') +
@@ -383,11 +426,14 @@
           '<button class="btn ghost small" type="button" data-i="' + i + '" data-act="gallery">图集 ' + total + '</button>' +
         '</div>' +
         '<div class="dl-panel' + (g.maintenance ? ' is-maint' : '') + '">' +
-          '<div class="dl-head"><span class="dl-eyebrow"><i></i>下载与入口 · DOWNLOAD</span>' +
+          '<div class="dl-head"><span class="dl-eyebrow"><i></i>' + (g.reserve ? '预约与入口 · RESERVE' : '下载与入口 · DOWNLOAD') + '</span>' +
           '<span class="dl-status' + (g.maintenance ? ' is-maint' : '') + '"><i></i>' + g.dlStatus + '</span></div>' +
-          (g.maintenance
-            ? '<div class="dl-maint">该游戏正在维护调整，下载入口暂时关闭，恢复时间以小七直播间公告为准。</div>'
-            : '<div class="dl-rows">' + g.downloads.map(function (d, k) {
+          (g.reserve
+            ? '<div class="dl-reserve"><button class="btn solid small" type="button" data-i="' + i + '" data-act="reserve">立即预约</button>' +
+              '<figure class="dl-qr"><img src="' + g.reserveQr + '" alt="《' + g.name + '》客服预约二维码：微信扫码添加客服登记预约" loading="lazy" decoding="async"><figcaption>微信扫码 · 添加客服预约</figcaption></figure></div>'
+            : g.maintenance
+              ? '<div class="dl-maint">该游戏正在维护调整，下载入口暂时关闭，恢复时间以小七直播间公告为准。</div>'
+              : '<div class="dl-rows">' + g.downloads.map(function (d, k) {
             return '<a class="dl-btn' + (d.primary ? ' primary' : '') + '" href="' + d.url + '" target="_blank" rel="noopener noreferrer">' +
               '<span class="dl-text">' +
                 '<span class="dl-topline"><b class="dl-platform">' + d.platform + '</b><i class="dl-kind">' + entryKind(d) + '</i></span>' +
@@ -433,7 +479,15 @@
 
   /* ---------- 收尾下载带：随 GAMES 数组自动增减 ---------- */
   if (dlBand) {
-    dlBand.innerHTML = GAMES.map(function (g) {
+    dlBand.innerHTML = GAMES.map(function (g, i) {
+      if (g.reserve) {
+        return '<button type="button" class="dl-chip reveal" data-band-reserve="' + i + '" style="--accent:' + g.accent + '" aria-label="' + g.name + ' 立即预约">' +
+          '<span class="dc-index">' + g.index + '</span>' +
+          '<span class="dc-body"><b>' + g.name + '</b><span>预约通道 · ' + g.genre + '</span></span>' +
+          '<span class="dc-go">预约' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>' +
+        '</button>';
+      }
       var d = preferredEntry(g);
       if (!d) return '';
       var kind = entryKind(d);
@@ -474,9 +528,16 @@
 
     var pd = preferredEntry(g);
     if (heroDlBtn) {
-      if (pd && pd.url) {
+      if (g.reserve) {
+        heroDlBtn.style.display = '';
+        heroDlBtn.dataset.reserve = '1';
+        heroDlBtn.removeAttribute('data-url');
+        heroDlMain.textContent = '立即预约';
+        heroDlSub.textContent = '预约通道';
+      } else if (pd && pd.url) {
         heroDlBtn.style.display = '';
         heroDlBtn.dataset.url = pd.url;
+        heroDlBtn.dataset.reserve = '';
         heroDlMain.textContent = heroMainLabel(pd);
         heroDlSub.textContent = entryKind(pd);
       } else {
@@ -634,7 +695,16 @@
         'poster="' + g.video.poster + '" src="' + g.video.src + '"></video></div>';
     }
     openModal('实机演示 / GAMEPLAY', g.name, body +
-      '<p class="video-note">' + g.name + ' · 实机录屏 ' + g.video.len + '，取自小七直播片段，已压缩为 720p。</p>');
+      '<p class="video-note">' + (g.video.note || (g.name + ' · 实机录屏 ' + g.video.len + '，取自小七直播片段，已压缩为 720p。')) + '</p>');
+  }
+
+  /* 预约：弹出客服二维码 */
+  function openReserve(i) {
+    var g = GAMES[i];
+    var body = '<div class="reserve-qr">' +
+      '<img src="' + g.reserveQr + '" alt="《' + g.name + '》客服预约二维码，微信扫码添加客服登记预约" loading="lazy" decoding="async">' +
+      '<p class="reserve-tip">微信扫码添加客服，登记《' + g.name + '》预约；开服时间、下载入口与预约福利将通过客服通知。</p></div>';
+    openModal('预约 / RESERVE', g.name, body);
   }
 
   /* 图集 */
@@ -710,6 +780,9 @@
     var froll = e.target.closest('.f-roll');
     if (froll) { rollFortune(Number(froll.dataset.i)); return; }
 
+    var bandR = e.target.closest('[data-band-reserve]');
+    if (bandR) { openReserve(Number(bandR.dataset.bandReserve)); return; }
+
     var act = e.target.closest('[data-act]');
     if (act) {
       var i = act.dataset.i ? Number(act.dataset.i) : current;
@@ -717,7 +790,11 @@
       if (kind === 'video') openVideo(i);
       else if (kind === 'gallery') openGallery(i);
       else if (kind === 'archive') gotoDossier(i);
-      else if (kind === 'download' && act.dataset.url) window.open(act.dataset.url, '_blank', 'noopener');
+      else if (kind === 'reserve') openReserve(i);
+      else if (kind === 'download') {
+        if (GAMES[i].reserve) openReserve(i);
+        else if (act.dataset.url) window.open(act.dataset.url, '_blank', 'noopener');
+      }
       return;
     }
 
@@ -725,6 +802,7 @@
     if (cact) {
       var ci = Number(cact.dataset.i);
       if (cact.dataset.cardAct === 'video') openVideo(ci);
+      else if (cact.dataset.cardAct === 'reserve') openReserve(ci);
       else if (cact.dataset.cardAct === 'download') {
         var cd = preferredEntry(GAMES[ci]);
         if (cd && cd.url) window.open(cd.url, '_blank', 'noopener');
