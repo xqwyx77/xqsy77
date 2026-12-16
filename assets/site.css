@@ -737,3 +737,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offs
   .gp-index{grid-template-columns:1fr}
   .gp-index span{grid-column:1}
 }
+
+/* ---------- 预约入口（待上线游戏） ---------- */
+.dl-reserve{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.dl-qr{display:flex;flex-direction:column;gap:10px;align-items:flex-start;margin:0}
+.dl-qr img{width:180px;max-width:100%;background:#fff;padding:8px;border-radius:10px;display:block}
+.dl-qr figcaption{font-size:12px;letter-spacing:.06em;color:var(--ink3)}
+.reserve-qr{display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+.reserve-qr img{width:240px;max-width:100%;background:#fff;padding:10px;border-radius:12px;display:block}
+.reserve-tip{font-size:13px;line-height:1.8;color:var(--ink3);max-width:420px}
