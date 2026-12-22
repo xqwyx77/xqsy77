@@ -7,8 +7,52 @@
 
   var GAMES = [
     {
-      id: 'quanli',
+      id: 'er2',
       index: '01',
+      name: '贰点零江湖群攻版',
+      short: '贰点零江湖',
+      latin: 'ER DIAN LING',
+      accent: '#C8532F',
+      genre: 'Q版武侠 · 群攻 MMORPG',
+      tags: ['全职业群攻', '五大门派', '自由交易', '公测中'],
+      hook: '一刀清屏，全屏混战。五大门派并肩闯江湖。',
+      cardHook: '刀客、剑客、枪客、弓手、医生，五个门派一起下场群刷。',
+      hero: { src: 'assets/img/er2-hero.webp', alt: '《贰点零江湖群攻版》主视觉：红发枪客持枪立于江湖山水之间，金色标题写贰点零江湖 群攻版，标语一刀清屏 全屏混战' },
+      card: { src: 'assets/img/er2-card.webp', alt: '《贰点零江湖群攻版》职业横幅：五大门派 Q 版立绘并肩而立，金色标题写五大门派 并肩闯江湖' },
+      icon: 'assets/img/er2-icon.webp',
+      desc: 'Q 版武侠向的群攻 MMORPG：刀客、剑客、枪客、弓手、医生五大门派并肩闯江湖，全职业群攻一刀清屏、全屏混战，刷怪不再一个一个点。押镖跑商、摆摊自由交易，打出来的东西能卖能换；经验副本、BOSS 竞赛、正邪之战与门派团战轮着开，灵宠伴战、翅膀幻武披风与挂机养成一路跟上。2026 年 12 月 22 日 10:00 公测（删档），12 月 27 日 10:00 正式开服。',
+      feats: [
+        ['全职业群攻', '五个职业全部带群攻，一刀清屏、全屏混战，清小怪、抢 BOSS 都是满屏数字。'],
+        ['五大门派', '刀客高血高防稳居前排，剑客身法灵动剑出如风，枪客雷霆突刺爆发当先，弓手远程狙杀百步穿杨，医生悬壶济世团队后盾。'],
+        ['自由交易', '押镖跑商、摆摊自由交易，打出来的装备材料能直接卖，以游养游。'],
+        ['挂机养成', '经验副本、BOSS 竞赛、正邪之战、门派团战轮着开；灵宠伴战、翅膀幻武披风与挂机养成一路跟上，通勤也能挂。']
+      ],
+      gallery: [
+        { src: 'assets/img/er2-g1.webp', alt: '《贰点零江湖群攻版》五职群像：湖畔剑客与刀客对拼、弓手远程压阵，群战背景，标语句群攻开战 秒刷全屏', cap: '五大门派 · 并肩闯江湖' },
+        { src: 'assets/img/er2-g2.webp', alt: '《贰点零江湖群攻版》门派团战实拍：正邪两派混战于城门前，满屏群攻特效', cap: '正邪争锋 · 门派团战' },
+        { src: 'assets/img/er2-g3.webp', alt: '《贰点零江湖群攻版》实机截图：Q版角色在怀旧地图群刷小怪，任务追踪与右下功能栏齐全', cap: '怀旧地图 · 群怪狂刷' },
+        { src: 'assets/img/er2-g4.webp', alt: '《贰点零江湖群攻版》方形主视觉：红发枪客持枪特写，标语组队围杀 全域压制', cap: '红发枪客 · 组队围杀' }
+      ],
+      video: {
+        segments: [
+          { label: '实机 · 全屏群攻', poster: 'assets/img/er2-v1.webp', src: 'assets/video/er2-demo-1.mp4' }
+        ],
+        len: '约 2 分 35 秒',
+        note: '《贰点零江湖群攻版》实机录屏一段，已压缩为 1280 宽，取自游戏战斗画面。'
+      },
+      reserve: true,
+      reserveQr: 'assets/img/kefu-qr.webp',
+      reserveQrFallback: 'assets/img/kefu-qr-720.jpg',
+      qrCaption: '微信扫码 · 加客服领专属礼包码',
+      reserveTip: '微信扫码添加小七客服，报游戏名领《贰点零江湖群攻版》专属礼包码；12·27 开服当天的下载入口与活动细则也通过客服通知。',
+      reserveLabel: '加客服领码',
+      dlStatus: '公测中 · 12·27 开服',
+      downloads: [],
+      dlNote: '12 月 22 日 10:00 公测删档，12 月 27 日 10:00 正式开服；本站不代发安装包，加客服报游戏名领专属礼包码，开服入口由客服通知。'
+    },
+    {
+      id: 'quanli',
+      index: '02',
       name: '权力之望',
       short: '权力之望',
       latin: 'LORDNINE',
@@ -42,14 +86,72 @@
         note: '《权力之望》预约宣传片两段，已压缩为 720p，取自官方宣传素材。'
       },
       reserve: true,
-      reserveQr: 'assets/img/quanli-qr.webp',
+      reserveQr: 'assets/img/kefu-qr.webp',
+      reserveQrFallback: 'assets/img/kefu-qr-720.jpg',
+      dlStatus: '预约中 · 待上线',
+      downloads: [],
+      dlNote: '游戏尚未上线，暂不提供下载；点击「立即预约」扫码添加客服，登记预约并接收开服通知。'
+    },
+    {
+      id: 'eternal',
+      index: '03',
+      name: '代号永恒',
+      short: '代号永恒',
+      latin: 'THE ETERNAL',
+      accent: '#8F9BF5',
+      genre: '横版动作 · Q版 MMO',
+      tags: ['三人同行', '横版动作', '五阶转职', '预约中'],
+      hook: '三人同行闯浮空大陆，赴一场青春之约。',
+      cardHook: '三人同行的横版动作副本，从基础转职一路练到觉醒。',
+      hero: { src: 'assets/img/eternal-hero.webp', alt: '《代号永恒》主视觉：星夜之下的浮空城堡与瀑布，代号永恒 THE ETERNAL，星夜之下 · 永恒相约，预约开启' },
+      card: { src: 'assets/img/eternal-card.webp', alt: '《代号永恒》主推海报：红发女剑士逆光而立，浮空城与漫天花瓣，代号永恒 THE ETERNAL 赴一场青春之约' },
+      icon: 'assets/img/eternal-icon.webp',
+      desc: '浮空大陆的青春冒险：三人同行的横版动作副本，从基础转职一路 1 转、2 转、3 转到觉醒，剑、弓、法杖各有流派；封印珠解锁 S2/S3/S4 形象，天狼、机娘、龙骑随心换。赛尔丁大陆从试炼森林一路打到戈尔戈斯洞窟，活动副本与追逐通行证持续推进。目前预约开启，开服时间与下载入口以客服通知为准。',
+      feats: [
+        ['三人同行', '组队下本的横版动作副本，三人配合推进，一个人也能刷，人多才是原汁原味。'],
+        ['五阶转职', '基础转职之后还有 1 转、2 转、3 转与觉醒，一条线练下去，武器与技能跟着换代。'],
+        ['封印珠形象', '封印珠解锁 S2/S3/S4 形象，天狼、机娘、龙骑随心换，造型和战力一起长。'],
+        ['副本与通行证', '从噩梦剧团到次元追击者，活动副本轮着开；追逐通行证与新英雄签到奖励持续推进。']
+      ],
+      gallery: [
+        {
+          src: 'assets/img/eternal-g1.webp',
+          alt: '《代号永恒》三人小队海报：红发女剑士、紫发剑客与红发少年立于浮空大陆崖边，代号永恒 THE ETERNAL 三人同行 冒险启程',
+          cap: '三人同行 · 冒险启程'
+        },
+        {
+          src: 'assets/img/eternal-g2.webp',
+          alt: '《代号永恒》世界观海报：云海之上的白色城堡与长桥瀑布，三名冒险者远眺，代号永恒 THE ETERNAL 浮空大陆的青春冒险',
+          cap: '浮空大陆 · 世界观'
+        },
+        {
+          src: 'assets/img/eternal-g3.webp',
+          alt: '《代号永恒》角色选择界面实拍：爱利西思基础转职与 1 转、2 转、3 转、觉醒分支，右侧 MP、AP 与多功能角色列表',
+          cap: '角色选择 · 五阶转职'
+        },
+        {
+          src: 'assets/img/eternal-g4.webp',
+          alt: '《代号永恒》赛尔丁大陆副本地图实拍：试炼森林、试炼塔、赛尔丁城堡、嘉莉海滩、半兽人寺院、戈尔戈斯洞窟路线',
+          cap: '赛尔丁大陆 · 副本路线'
+        }
+      ],
+      video: {
+        segments: [
+          { label: '实机 · 试炼塔战斗', poster: 'assets/img/eternal-v1.webp', src: 'assets/video/eternal-demo-1.mp4' }
+        ],
+        len: '一段实机 · 约 1 分 54 秒',
+        note: '《代号永恒》实机演示一段，已压缩为 720p，取自游戏战斗画面。'
+      },
+      reserve: true,
+      reserveQr: 'assets/img/kefu-qr.webp',
+      reserveQrFallback: 'assets/img/kefu-qr-720.jpg',
       dlStatus: '预约中 · 待上线',
       downloads: [],
       dlNote: '游戏尚未上线，暂不提供下载；点击「立即预约」扫码添加客服，登记预约并接收开服通知。'
     },
     {
       id: 'luna',
-      index: '02',
+      index: '04',
       name: '露娜2：拾光之约',
       short: '露娜2',
       latin: 'LUNA 2',
@@ -84,7 +186,7 @@
     },
     {
       id: 'elf',
-      index: '03',
+      index: '05',
       name: '精灵永恒',
       short: '精灵永恒',
       latin: 'JINGLING YONGHENG',
@@ -114,7 +216,7 @@
     },
     {
       id: 'ice',
-      index: '04',
+      index: '06',
       name: '小小屠龙 · 冰雪传奇',
       short: '小小屠龙',
       latin: 'BINGXUE CHUANQI',
@@ -146,7 +248,7 @@
     },
     {
       id: 'lian',
-      index: '05',
+      index: '07',
       name: '英雄连城',
       short: '英雄连城',
       latin: 'YINGXIONG LIANCHENG',
@@ -181,7 +283,7 @@
     },
     {
       id: 'taoyuan',
-      index: '06',
+      index: '08',
       name: '桃园将帅录',
       short: '桃园将帅录',
       latin: 'TAOYUAN JIANGSHUALU',
@@ -216,7 +318,7 @@
     },
     {
       id: 'cq',
-      index: '07',
+      index: '09',
       name: '3D传奇点卡版',
       short: '3D传奇',
       latin: '3D LEGEND',
@@ -379,7 +481,7 @@
       '<div class="card-actions">' +
         '<button type="button" class="card-act" data-card-act="video" data-i="' + i + '">实机演示</button>' +
         (g.reserve
-          ? '<button type="button" class="card-act alt" data-card-act="reserve" data-i="' + i + '">立即预约</button>'
+          ? '<button type="button" class="card-act alt" data-card-act="reserve" data-i="' + i + '">' + (g.reserveLabel || '立即预约') + '</button>'
           : g.maintenance
             ? '<button type="button" class="card-act alt disabled" disabled>暂未开放</button>'
             : '<button type="button" class="card-act alt" data-card-act="download" data-i="' + i + '">直接下载</button>') +
@@ -429,8 +531,8 @@
           '<div class="dl-head"><span class="dl-eyebrow"><i></i>' + (g.reserve ? '预约与入口 · RESERVE' : '下载与入口 · DOWNLOAD') + '</span>' +
           '<span class="dl-status' + (g.maintenance ? ' is-maint' : '') + '"><i></i>' + g.dlStatus + '</span></div>' +
           (g.reserve
-            ? '<div class="dl-reserve"><button class="btn solid small" type="button" data-i="' + i + '" data-act="reserve">立即预约</button>' +
-              '<figure class="dl-qr"><img src="' + g.reserveQr + '" alt="《' + g.name + '》客服预约二维码：微信扫码添加客服登记预约" loading="lazy" decoding="async"><figcaption>微信扫码 · 添加客服预约</figcaption></figure></div>'
+            ? '<div class="dl-reserve"><button class="btn solid small" type="button" data-i="' + i + '" data-act="reserve">' + (g.reserveLabel || '立即预约') + '</button>' +
+              '<figure class="dl-qr">' + qrHtml(g) + '<figcaption>' + (g.qrCaption || '微信扫码 · 添加客服预约') + '</figcaption></figure></div>'
             : g.maintenance
               ? '<div class="dl-maint">该游戏正在维护调整，下载入口暂时关闭，恢复时间以小七直播间公告为准。</div>'
               : '<div class="dl-rows">' + g.downloads.map(function (d, k) {
@@ -484,7 +586,7 @@
         return '<button type="button" class="dl-chip reveal" data-band-reserve="' + i + '" style="--accent:' + g.accent + '" aria-label="' + g.name + ' 立即预约">' +
           '<span class="dc-index">' + g.index + '</span>' +
           '<span class="dc-body"><b>' + g.name + '</b><span>预约通道 · ' + g.genre + '</span></span>' +
-          '<span class="dc-go">预约' +
+          '<span class="dc-go">' + (g.reserveLabel ? '领礼包码' : '预约') +
           '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>' +
         '</button>';
       }
@@ -532,7 +634,7 @@
         heroDlBtn.style.display = '';
         heroDlBtn.dataset.reserve = '1';
         heroDlBtn.removeAttribute('data-url');
-        heroDlMain.textContent = '立即预约';
+        heroDlMain.textContent = g.reserveLabel || '立即预约';
         heroDlSub.textContent = '预约通道';
       } else if (pd && pd.url) {
         heroDlBtn.style.display = '';
@@ -698,12 +800,21 @@
       '<p class="video-note">' + (g.video.note || (g.name + ' · 实机录屏 ' + g.video.len + '，取自小七直播片段，已压缩为 720p。')) + '</p>');
   }
 
+  /* 客服二维码：webp 优先、jpg 兜底，不懒加载，固定尺寸避免空白帧 */
+  function qrHtml(g, variant) {
+    var alt = variant === 'modal'
+      ? '《' + g.name + '》客服预约二维码，微信扫码添加客服登记预约'
+      : '《' + g.name + '》客服预约二维码：微信扫码添加客服登记预约';
+    return '<picture><source srcset="' + g.reserveQr + '" type="image/webp">' +
+      '<img src="' + (g.reserveQrFallback || g.reserveQr) + '" alt="' + alt + '" width="720" height="720" decoding="async"></picture>';
+  }
+
   /* 预约：弹出客服二维码 */
   function openReserve(i) {
     var g = GAMES[i];
-    var body = '<div class="reserve-qr">' +
-      '<img src="' + g.reserveQr + '" alt="《' + g.name + '》客服预约二维码，微信扫码添加客服登记预约" loading="lazy" decoding="async">' +
-      '<p class="reserve-tip">微信扫码添加客服，登记《' + g.name + '》预约；开服时间、下载入口与预约福利将通过客服通知。</p></div>';
+    var body = '<div class="reserve-qr">' + qrHtml(g, 'modal') +
+      '<p class="reserve-tip">' + (g.reserveTip || ('微信扫码添加客服，登记《' + g.name + '》预约；开服时间、下载入口与预约福利将通过客服通知。')) + '</p>' +
+      '<p class="reserve-alt"><a href="' + g.reserveQr + '" target="_blank" rel="noopener">图片没显示？点这里直接打开二维码大图</a></p></div>';
     openModal('预约 / RESERVE', g.name, body);
   }
 
@@ -929,6 +1040,15 @@
     });
   }
   setCounts();
+
+  /* 预约二维码预热：进站即拉取，点「立即预约」时秒出图 */
+  GAMES.forEach(function (g) {
+    if (g.reserve && g.reserveQr) {
+      var warm = new Image();
+      warm.src = g.reserveQr;
+    }
+  });
+
   activate(0);
   restartBar();
 })();
