@@ -897,10 +897,10 @@ body.qr-away .qr-dock{opacity:0;transform:translateY(10px);pointer-events:none}
 
 /* ================= 攻略 · 文章外链卡片（详情页） ================= */
 .guide-list{display:grid;gap:14px;margin-top:18px}
-.guide-card{display:grid;grid-template-columns:160px 1fr;gap:18px;align-items:center;padding:16px 18px;border:1px solid var(--line);background:linear-gradient(180deg,var(--bg3),var(--bg2));transition:border-color .25s ease,transform .3s var(--ease)}
+.guide-card{display:grid;grid-template-columns:180px 1fr;gap:18px;align-items:center;padding:16px 18px;border:1px solid var(--line);background:linear-gradient(180deg,var(--bg3),var(--bg2));transition:border-color .25s ease,transform .3s var(--ease)}
 .guide-card:hover{border-color:var(--brass);transform:translateY(-2px)}
 .guide-cover{flex:none}
-.guide-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line-soft)}
+.guide-cover img{width:100%;height:auto;border:1px solid var(--line-soft)}
 .guide-body{display:flex;flex-direction:column;gap:8px;min-width:0}
 .guide-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .guide-tag{font-family:var(--cond);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);border:1px solid var(--brass-dim);padding:2px 8px;border-radius:2px}
@@ -911,5 +911,4 @@ body.qr-away .qr-dock{opacity:0;transform:translateY(10px);pointer-events:none}
 .guide-go svg{width:14px;height:14px}
 @media(max-width:720px){
   .guide-card{grid-template-columns:1fr;gap:12px}
-  .guide-cover img{aspect-ratio:16/9}
 }
