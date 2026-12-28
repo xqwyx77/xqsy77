@@ -894,3 +894,22 @@ body.qr-away .qr-dock{opacity:0;transform:translateY(10px);pointer-events:none}
   .card.featured .card-figure{aspect-ratio:auto;flex:1 1 auto;min-height:260px}
   .card.featured .card-figure img{object-position:center 8%}
 }
+
+/* ================= 攻略 · 文章外链卡片（详情页） ================= */
+.guide-list{display:grid;gap:14px;margin-top:18px}
+.guide-card{display:grid;grid-template-columns:160px 1fr;gap:18px;align-items:center;padding:16px 18px;border:1px solid var(--line);background:linear-gradient(180deg,var(--bg3),var(--bg2));transition:border-color .25s ease,transform .3s var(--ease)}
+.guide-card:hover{border-color:var(--brass);transform:translateY(-2px)}
+.guide-cover{flex:none}
+.guide-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line-soft)}
+.guide-body{display:flex;flex-direction:column;gap:8px;min-width:0}
+.guide-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.guide-tag{font-family:var(--cond);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);border:1px solid var(--brass-dim);padding:2px 8px;border-radius:2px}
+.guide-date{font-size:11.5px;color:var(--ink3)}
+.guide-title{font-family:var(--serif);font-weight:700;font-size:16px;letter-spacing:.03em;color:var(--ink)}
+.guide-sum{font-size:13px;line-height:1.8;color:var(--ink2)}
+.guide-go{display:inline-flex;align-items:center;gap:6px;margin-top:2px;font-family:var(--cond);font-size:12px;letter-spacing:.14em;color:var(--brass)}
+.guide-go svg{width:14px;height:14px}
+@media(max-width:720px){
+  .guide-card{grid-template-columns:1fr;gap:12px}
+  .guide-cover img{aspect-ratio:16/9}
+}
