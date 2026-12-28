@@ -26,9 +26,36 @@
       //   cover: 'assets/img/er2-guide1.webp'
       // }
     ],
-    quanli: [],
-    eternal: [],
-    luna: [],
+    quanli: [
+      {
+        title: '预约礼包怎么领？《权力之望》预约福利领取顺序与常见疑问整理',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/DqaH1gFX7ksmGbdkhwU_hw',
+        date: '2026-12-28',
+        summary: '按领取顺序整理预约专属礼包与新手福利的获取流程，刚完成预约的玩家可以对照查看。',
+        cover: 'assets/img/quanli-guide1.webp'
+      }
+    ],
+    eternal: [
+      {
+        title: '《代号永恒》：碧海沙滩之上，一场横版冒险正在启程',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/M2zfNrDPnA4vIAUSheYz5Q',
+        date: '2026-12-22',
+        summary: '从晴日海滩启程的横版卡通冒险：嘉莉海滩、试炼森林到戈尔戈斯洞窟，多层平台跳跃走位，副本一路推进。',
+        cover: 'assets/img/eternal-guide1.webp'
+      }
+    ],
+    luna: [
+      {
+        title: '露娜2拾光之约加点别抄作业：先弄清三个问题（附资讯入口）',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/RJ_vLMzEJ2cj3jc0Yk2r5A',
+        date: '2026-12-28',
+        summary: '不给现成加点表，先想清三个问题：大部分时间在做什么、配什么装、跟什么版本，加点才不容易抄错。',
+        cover: 'assets/img/luna-guide1.webp'
+      }
+    ],
     elf: [],
     ice: [],
     lian: [],
