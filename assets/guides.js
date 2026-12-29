@@ -34,6 +34,14 @@
         date: '2026-12-28',
         summary: '按领取顺序整理预约专属礼包与新手福利的获取流程，刚完成预约的玩家可以对照查看。',
         cover: 'assets/img/quanli-guide1.webp'
+      },
+      {
+        title: '登场人物与势力｜《权力之望》领主争霸背景下的角色梳理',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/HWytIgxhT4_ay86KOz19IA',
+        date: '2026-12-29',
+        summary: '梳理领主争霸背景下的登场人物与各方势力，开局前先了解角色立场与阵营关系。',
+        cover: 'assets/img/quanli-guide2.webp'
       }
     ],
     eternal: [
@@ -54,13 +62,48 @@
         date: '2026-12-28',
         summary: '不给现成加点表，先想清三个问题：大部分时间在做什么、配什么装、跟什么版本，加点才不容易抄错。',
         cover: 'assets/img/luna-guide1.webp'
+      },
+      {
+        title: '《露娜2拾光之约》认准入口，避开四种假页面',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/X3qrSxqpdkJwgs0ydz7N-g',
+        date: '2026-12-29',
+        summary: '教玩家认准正规入口，避开“高速下载”“一键安装”等四种仿冒假页面，下载前先核对。',
+        cover: 'assets/img/luna-guide2.webp'
       }
     ],
     elf: [],
-    ice: [],
+    ice: [
+      {
+        title: '从新手村无名小卒到一战封神，小小屠龙冰雪传奇把青春那套又搬回来了',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/0Ez4hZ4nM2vU3kc8W-AJuA',
+        date: '2026-11-20',
+        summary: '怀旧向冰雪复古：从新手村无名小卒慢慢熬到土城成名，老传奇的成长氛围又回来了。',
+        cover: 'assets/img/ice-guide1.webp'
+      }
+    ],
     lian: [],
-    taoyuan: [],
-    cq: []
+    taoyuan: [
+      {
+        title: '找个能随时组队的三国手游，《桃园将帅录》这几点挺省心',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/bGVvvbKdfs4MW_YlY0Xtdg',
+        date: '2026-11-29',
+        summary: '主打随时组队的三国手游：从组队节奏到日常福利，聊聊《桃园将帅录》适合休闲玩家的几点。',
+        cover: 'assets/img/taoyuan-guide1.webp'
+      }
+    ],
+    cq: [
+      {
+        title: '3D传奇下载路径与新手福利：参加行会活动前可以先看这篇',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/1eaBB75Thy1uHHTdveht1A',
+        date: '2026-12-10',
+        summary: '梳理下载路径与新手福利，从组队集结到攻城配合，参加行会活动前可以先看这篇。',
+        cover: 'assets/img/cq-guide1.webp'
+      }
+    ]
   };
 
   function esc(s) {
