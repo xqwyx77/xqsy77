@@ -42,6 +42,14 @@
         date: '2026-12-29',
         summary: '梳理领主争霸背景下的登场人物与各方势力，开局前先了解角色立场与阵营关系。',
         cover: 'assets/img/quanli-guide2.webp'
+      },
+      {
+        title: '进服第一步做什么？国服《权力之望》新手上手流程与时间安排清单',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/wF_NmsOBCOBGjzCBX74Gkg',
+        date: '2026-12-30',
+        summary: '梳理进服第一步该做什么，按时间安排整理国服新手上手流程清单，新手进服可对照跟进。',
+        cover: 'assets/img/quanli-guide3.webp'
       }
     ],
     eternal: [
@@ -70,6 +78,14 @@
         date: '2026-12-29',
         summary: '教玩家认准正规入口，避开“高速下载”“一键安装”等四种仿冒假页面，下载前先核对。',
         cover: 'assets/img/luna-guide2.webp'
+      },
+      {
+        title: '露娜2坐骑和宠物不是装饰：养成先看这几点',
+        platform: '公众号',
+        url: 'https://mp.weixin.qq.com/s/MfTkWQlzcXFdI7MJpuvqXg',
+        date: '2026-12-30',
+        summary: '坐骑和宠物不只是装饰，养成前先看这几点，避免资源点错、走弯路。',
+        cover: 'assets/img/luna-guide3.webp'
       }
     ],
     elf: [],
