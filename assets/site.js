@@ -7,8 +7,50 @@
 
   var GAMES = [
     {
-      id: 'er2',
+      id: 'quanli',
       index: '01',
+      name: '权力之望',
+      short: '权力之望',
+      latin: 'LORDNINE',
+      accent: '#C8A24B',
+      genre: '无固定职业 · 魔幻 MMO',
+      tags: ['无固定职业', '九武器切换', '魔幻大世界', '预约中'],
+      hook: '九种武器自由切换，54 种能力自由搭配，第十位领主等你来。',
+      cardHook: '无固定职业成长，九武器随心切换，中世纪奇幻大世界预约开启。',
+      hero: { src: 'assets/img/quanli-hero.webp', alt: '《权力之望》主视觉：黑旗龙骑士与晨曦城堡大军列阵，权力之望 LORDNINE，无固定职业魔幻 MMO 预约开启' },
+      card: { src: 'assets/img/quanli-card.webp', alt: '《权力之望》三主角海报：剑士、弓手与女法师立于雪山城堡前，九种武器自由切换、54 种能力自由搭配、60+ 战斗流派' },
+      icon: 'assets/img/quanli-icon.webp',
+      desc: '无固定职业的魔幻大世界：九种武器随心切换，54 种能力自由搭配，60+ 战斗流派任你组合。城堡、山脉与巨龙的中世纪奇幻版图上，剑士、弓手、法师只是起点，第十位领主的位置留给你。目前预约开启，开服时间与下载入口以客服通知为准。',
+      feats: [
+        ['无固定职业', '九种武器随心切换，能力流派自由组合，不用被一个职业绑死，想怎么玩就怎么玩。'],
+        ['60+ 战斗流派', '54 种能力自由搭配，近战、远程、法术各有打法，一套技能玩出多种节奏。'],
+        ['魔幻大世界', '城堡、山脉、巨龙与军团，中世纪奇幻版图逐步展开，世界首领与领地争斗等你加入。'],
+        ['预约福利', '史诗坐骑、传说装备、限时福利与专属称号待领，预约成功后开服第一时间通知。']
+      ],
+      gallery: [
+        { src: 'assets/img/quanli-g1.webp', alt: '《权力之望》夕阳河谷城堡海报：四名角色沿石阶望向城堡与河谷，九武器自由切换 · 60+ 战斗流派 · 第十位领主等你来', cap: '领主集结 · 河谷城堡' },
+        { src: 'assets/img/quanli-g2.webp', alt: '《权力之望》双剑徽章方形海报：黑金盾徽与交叉利剑，预约开启 · 福利待领', cap: '预约开启 · 福利待领' },
+        { src: 'assets/img/quanli-g3.webp', alt: '《权力之望》竖版海报：紫披风女剑士持剑立于月下城堡前，无固定职业成长 · 九种武器随心切换 · 中世纪奇幻大世界', cap: '月下女剑士 · 竖版海报' },
+        { src: 'assets/img/quanli-g4.webp', alt: '《权力之望》方形标题海报：蓝甲与红袍两名角色，LN 權力之望标识', cap: 'LN · 权力之望' }
+      ],
+      video: {
+        segments: [
+          { label: '预告片一 · 军团列阵', poster: 'assets/img/quanli-v1.webp', src: 'assets/video/quanli-demo-1.mp4' },
+          { label: '预告片二 · 女法师登场', poster: 'assets/img/quanli-v2.webp', src: 'assets/video/quanli-demo-2.mp4' }
+        ],
+        len: '两段预告 · 约 1 分 49 秒',
+        note: '《权力之望》预约宣传片两段，已压缩为 720p，取自官方宣传素材。'
+      },
+      reserve: true,
+      reserveQr: 'assets/img/kefu-qr.webp',
+      reserveQrFallback: 'assets/img/kefu-qr-720.jpg',
+      dlStatus: '预约中 · 待上线',
+      downloads: [],
+      dlNote: '游戏尚未上线，暂不提供下载；点击「立即预约」扫码添加客服，登记预约并接收开服通知。'
+    },
+    {
+      id: 'er2',
+      index: '02',
       name: '贰点零江湖群攻版',
       short: '贰点零江湖',
       latin: 'ER DIAN LING',
@@ -49,48 +91,6 @@
       dlStatus: '公测中 · 12·27 开服',
       downloads: [],
       dlNote: '12 月 22 日 10:00 公测删档，12 月 27 日 10:00 正式开服；本站不代发安装包，加客服报游戏名领专属礼包码，开服入口由客服通知。'
-    },
-    {
-      id: 'quanli',
-      index: '02',
-      name: '权力之望',
-      short: '权力之望',
-      latin: 'LORDNINE',
-      accent: '#C8A24B',
-      genre: '无固定职业 · 魔幻 MMO',
-      tags: ['无固定职业', '九武器切换', '魔幻大世界', '预约中'],
-      hook: '九种武器自由切换，54 种能力自由搭配，第十位领主等你来。',
-      cardHook: '无固定职业成长，九武器随心切换，中世纪奇幻大世界预约开启。',
-      hero: { src: 'assets/img/quanli-hero.webp', alt: '《权力之望》主视觉：黑旗龙骑士与晨曦城堡大军列阵，权力之望 LORDNINE，无固定职业魔幻 MMO 预约开启' },
-      card: { src: 'assets/img/quanli-card.webp', alt: '《权力之望》三主角海报：剑士、弓手与女法师立于雪山城堡前，九种武器自由切换、54 种能力自由搭配、60+ 战斗流派' },
-      icon: 'assets/img/quanli-icon.webp',
-      desc: '无固定职业的魔幻大世界：九种武器随心切换，54 种能力自由搭配，60+ 战斗流派任你组合。城堡、山脉与巨龙的中世纪奇幻版图上，剑士、弓手、法师只是起点，第十位领主的位置留给你。目前预约开启，开服时间与下载入口以客服通知为准。',
-      feats: [
-        ['无固定职业', '九种武器随心切换，能力流派自由组合，不用被一个职业绑死，想怎么玩就怎么玩。'],
-        ['60+ 战斗流派', '54 种能力自由搭配，近战、远程、法术各有打法，一套技能玩出多种节奏。'],
-        ['魔幻大世界', '城堡、山脉、巨龙与军团，中世纪奇幻版图逐步展开，世界首领与领地争斗等你加入。'],
-        ['预约福利', '史诗坐骑、传说装备、限时福利与专属称号待领，预约成功后开服第一时间通知。']
-      ],
-      gallery: [
-        { src: 'assets/img/quanli-g1.webp', alt: '《权力之望》夕阳河谷城堡海报：四名角色沿石阶望向城堡与河谷，九武器自由切换 · 60+ 战斗流派 · 第十位领主等你来', cap: '领主集结 · 河谷城堡' },
-        { src: 'assets/img/quanli-g2.webp', alt: '《权力之望》双剑徽章方形海报：黑金盾徽与交叉利剑，预约开启 · 福利待领', cap: '预约开启 · 福利待领' },
-        { src: 'assets/img/quanli-g3.webp', alt: '《权力之望》竖版海报：紫披风女剑士持剑立于月下城堡前，无固定职业成长 · 九种武器随心切换 · 中世纪奇幻大世界', cap: '月下女剑士 · 竖版海报' },
-        { src: 'assets/img/quanli-g4.webp', alt: '《权力之望》方形标题海报：蓝甲与红袍两名角色，LN 權力之望标识', cap: 'LN · 权力之望' }
-      ],
-      video: {
-        segments: [
-          { label: '预告片一 · 军团列阵', poster: 'assets/img/quanli-v1.webp', src: 'assets/video/quanli-demo-1.mp4' },
-          { label: '预告片二 · 女法师登场', poster: 'assets/img/quanli-v2.webp', src: 'assets/video/quanli-demo-2.mp4' }
-        ],
-        len: '两段预告 · 约 1 分 49 秒',
-        note: '《权力之望》预约宣传片两段，已压缩为 720p，取自官方宣传素材。'
-      },
-      reserve: true,
-      reserveQr: 'assets/img/kefu-qr.webp',
-      reserveQrFallback: 'assets/img/kefu-qr-720.jpg',
-      dlStatus: '预约中 · 待上线',
-      downloads: [],
-      dlNote: '游戏尚未上线，暂不提供下载；点击「立即预约」扫码添加客服，登记预约并接收开服通知。'
     },
     {
       id: 'eternal',
